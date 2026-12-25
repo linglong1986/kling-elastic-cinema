@@ -1,0 +1,4 @@
+interface:
+  display_name: "弹性实拍导演 · Kling"
+  short_description: "只给一句创意，自动设计风格化实拍的分镜、镜头运动与声音"
+  default_prompt: "用 $kling-elastic-cinema 把我的创意拍成一份可用于可灵的分镜提示词。按创意自己决定时长、镜数和风格强度。"
